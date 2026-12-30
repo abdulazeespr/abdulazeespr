@@ -19,8 +19,6 @@
 | **[HR Agent](https://github.com/abdulazeespr/HR_Agent)** | HR policy assistant using retrieval over company documents | LangChain, FAISS, Groq, Streamlit |
 | **[AI LogoMaker](https://github.com/abdulazeespr/logoMaker)** · [Live](https://logo-maker-teal.vercel.app) | Turns a short description into logo designs | Next.js, Gemini, Hugging Face, Firebase |
 
-**Website:** [Jess Mar Constructores](https://site-ten-livid.vercel.app), a construction company in Panama
-
 ## Tech stack
 
 **Languages:** TypeScript, JavaScript, Python<br>
