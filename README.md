@@ -5,7 +5,6 @@
 - 🚀 Sole developer of platforms with 1,000+ daily users
 - 🤖 Building LLM workflows and agents with LangGraph and LangChain
 - 🏥 Currently working on [CareQueue](https://github.com/abdulazeespr/Carequeue), hospital booking with a chat assistant
-- 🌐 Built the [Nahid AA website](https://nahid-iota.vercel.app) for a real estate videographer in Dubai
 - 🧪 Experimenting and learning with [Kadha Studio](https://github.com/abdulazeespr/KadhaStudio), an AI video maker
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square)](https://www.linkedin.com/in/abdul-azees-pr)
@@ -20,7 +19,7 @@
 | **[HR Agent](https://github.com/abdulazeespr/HR_Agent)** | HR policy assistant using retrieval over company documents | LangChain, FAISS, Groq, Streamlit |
 | **[AI LogoMaker](https://github.com/abdulazeespr/logoMaker)** · [Live](https://logo-maker-teal.vercel.app) | Turns a short description into logo designs | Next.js, Gemini, Hugging Face, Firebase |
 
-**Websites:** [Nahid AA](https://nahid-iota.vercel.app), a real estate videographer in Dubai · [Jess Mar Constructores](https://site-ten-livid.vercel.app), a construction company in Panama
+**Website:** [Jess Mar Constructores](https://site-ten-livid.vercel.app), a construction company in Panama
 
 ## Tech stack
 
